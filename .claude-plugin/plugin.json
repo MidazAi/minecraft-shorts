@@ -1,11 +1,23 @@
 {
   "name": "minecraft-shorts",
   "displayName": "Minecraft Shorts (Free)",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Free step-by-step guide for making viral 3D Minecraft-style animation Shorts with Claude, no Blender and no 3D experience. It walks you through the 17-step workflow from the YouTube tutorial with every prompt word for word: one command per step, plus fix-up commands for faces, acting, shots and sound, a final checklist and every free tool link. Start with /minecraft-shorts:start. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.",
   "author": {
     "name": "Midaz"
   },
-  "keywords": ["youtube-shorts", "minecraft-style", "3d-animation", "blocky-characters", "voxel", "remotion", "threejs", "sketchfab", "pixabay", "video", "tutorial"],
+  "keywords": [
+    "youtube-shorts",
+    "minecraft-style",
+    "3d-animation",
+    "blocky-characters",
+    "voxel",
+    "remotion",
+    "threejs",
+    "sketchfab",
+    "pixabay",
+    "video",
+    "tutorial"
+  ],
   "license": "MIT"
 }

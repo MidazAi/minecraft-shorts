@@ -37,6 +37,8 @@ Claude downloads the plugin from this page for you. No GitHub account needed.
 
 **3. From the zip:** [download it here](https://github.com/MidazAi/minecraft-shorts/archive/refs/heads/main.zip) (no account needed), unzip it, and follow **[INSTALL.md](INSTALL.md)**.
 
+In the Claude desktop app you can also upload that zip as it is: **Customize → Plugins → Add → Upload plugin** (don't unzip it).
+
 ## Quick start
 
 1. Create a folder called `minecraft-shorts`. In the Claude app, open the **Code** tab and choose that folder.

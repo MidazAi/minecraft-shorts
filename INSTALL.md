@@ -16,12 +16,18 @@ Or in a terminal: `claude plugin marketplace add MidazAi/minecraft-shorts`, then
 
 That's it. Skip to **3. Check it works** below. The rest of this page is for installing from the zip.
 
+## Or: upload the zip in the Claude desktop app
+
+1. Download the zip: [direct link](https://github.com/MidazAi/minecraft-shorts/archive/refs/heads/main.zip) (`minecraft-shorts-main.zip`, no account needed). Don't unzip it.
+2. In the Claude desktop app open **Customize** (bottom of the left sidebar) → **Plugins** → **Add** → **Upload plugin**, and choose `minecraft-shorts-main.zip`.
+3. Claude asks if you trust it: **Install**. (On a Mac, if Safari unzipped it, right-click the folder → **Compress** and upload that zip.)
+
 ## 1. Download, unzip and put the folder somewhere safe
 
 1. Download the zip: [direct link](https://github.com/MidazAi/minecraft-shorts/archive/refs/heads/main.zip) (no GitHub account needed). Or on the GitHub page, click the green **Code** button → **Download ZIP**.
 2. Unzip it (Windows: right-click the zip → **Extract All**; Mac: double-click it). It contains one folder, `minecraft-shorts-main`.
 3. Move the `minecraft-shorts-main` folder to a place where it can stay, for example your **Documents** folder. Claude keeps reading it from there, so don't delete or move it later.
-4. Check you have the right folder: `minecraft-shorts-main` contains `README.md`, `INSTALL.md`, a `plugins` folder and a hidden `.claude-plugin` folder.
+4. Check you have the right folder: `minecraft-shorts-main` contains `README.md`, `INSTALL.md`, a `skills` folder and a hidden `.claude-plugin` folder.
    - Windows "Extract All" sometimes adds an extra folder around it (a second `minecraft-shorts-main` inside the first). Use the inner `minecraft-shorts-main` folder.
    - On a Mac, folders starting with a dot are hidden in Finder. That's normal (press Cmd+Shift+. to show them).
 
@@ -85,12 +91,12 @@ Start the CLI with the plugin loaded for this session only:
 
 Windows:
 ```
-claude --plugin-dir "C:\Users\YOU\Documents\minecraft-shorts-main\plugins\minecraft-shorts"
+claude --plugin-dir "C:\Users\YOU\Documents\minecraft-shorts-main"
 ```
 
 Mac:
 ```
-claude --plugin-dir "/Users/YOU/Documents/minecraft-shorts-main/plugins/minecraft-shorts"
+claude --plugin-dir "/Users/YOU/Documents/minecraft-shorts-main"
 ```
 
 ## 3. Check it works

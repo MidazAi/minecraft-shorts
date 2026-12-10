@@ -5,19 +5,28 @@
   },
   "metadata": {
     "description": "Free Claude Code plugin from Midaz (Make Money Online with AI): viral 3D Minecraft-style animation Shorts made with Claude, no Blender.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "minecraft-shorts",
-      "source": "./plugins/minecraft-shorts",
+      "source": "./",
       "description": "Free step-by-step guide for making viral 3D Minecraft-style animation Shorts with Claude (no Blender, no 3D experience): the 17-step workflow from the tutorial, with every prompt word for word.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Midaz"
       },
       "license": "MIT",
-      "keywords": ["youtube-shorts", "minecraft-style", "3d-animation", "blocky-characters", "remotion", "threejs", "video", "tutorial"],
+      "keywords": [
+        "youtube-shorts",
+        "minecraft-style",
+        "3d-animation",
+        "blocky-characters",
+        "remotion",
+        "threejs",
+        "video",
+        "tutorial"
+      ],
       "category": "productivity"
     }
   ]
